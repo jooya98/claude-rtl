@@ -49,6 +49,19 @@ RTL_JS_PAYLOAD = """;(function() {
       const style = document.createElement('style');
       style.id = 'claude-rtl-styles';
       style.textContent = `
+        @import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Vazirmatn:wght@100..900&display=swap');
+
+        /* Main font declarations for mixed Persian/English text rendering */
+        body, 
+        .font-claude-message, 
+        .font-claude-response-body, 
+        .standard-markdown, 
+        p, li, h1, h2, h3, h4, h5, h6, blockquote, td, th, 
+        .ProseMirror,
+        textarea {
+          font-family: 'JetBrains Mono', 'Vazirmatn', system-ui, -apple-system, BlinkMacSystemFont, sans-serif !important;
+        }
+
         /* Align flipped text to the correct edge. */
         [data-rtl-dir="rtl"],
         [data-rtl-input][dir="rtl"] {
