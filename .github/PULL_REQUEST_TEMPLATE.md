@@ -1,0 +1,25 @@
+## Description
+Describe your changes in detail. If your changes affect the installer, indicate which operating systems (Linux, macOS, Windows) you tested the modifications on.
+
+## Motivation and Context
+Why is this change required? What problem does it solve? If it fixes an open issue, please link to the issue here:
+Fixes # (issue number)
+
+## How Has This Been Tested?
+- [ ] Unit tests run successfully: `python3 -m unittest tests/test_asar.py`
+- [ ] Manual test: Verified installing/uninstalling patch on Claude Desktop
+
+Please describe any specific setups or steps you took to verify your changes.
+
+## Types of changes
+- [ ] Bug fix (non-breaking change which fixes an issue)
+- [ ] New feature (non-breaking change which adds functionality)
+- [ ] Breaking change (fix or feature that would cause existing functionality to change)
+- [ ] Documentation update
+
+## Checklist:
+- [ ] My code follows the code style of this project.
+- [ ] My change requires a change to the documentation.
+- [ ] I have updated the documentation accordingly.
+- [ ] I have added tests to cover my changes.
+- [ ] All new and existing tests passed.

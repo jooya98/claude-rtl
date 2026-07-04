@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61.0.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "claude-rtl"
+version = "1.0.0"
+description = "A utility to safely patch Claude Desktop for Right-to-Left (RTL) support."
+readme = "README.md"
+requires-python = ">=3.7"
+license = { text = "MIT" }
+authors = [
+    { name = "Claude RTL Maintainers" }
+]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Environment :: Console",
+    "Intended Audience :: End Users/Desktop",
+    "Topic :: Utilities"
+]
+dependencies = []
+
+[project.scripts]
+claude-rtl = "claude_rtl.cli:main"

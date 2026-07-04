@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+ENV/
+
+# Development / Testing
+.pytest_cache/
+.coverage
+htmlcov/
+*.asar.tmp
+test_app*
+extracted_patched_asar/
+extracted_asar/
+
+# OS
+.DS_Store
+Thumbs.db
