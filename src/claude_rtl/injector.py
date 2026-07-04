@@ -59,7 +59,7 @@ RTL_JS_PAYLOAD = """;(function() {
         p, li, h1, h2, h3, h4, h5, h6, blockquote, td, th, 
         .ProseMirror,
         textarea {
-          font-family: 'JetBrains Mono', 'Vazirmatn', system-ui, -apple-system, BlinkMacSystemFont, sans-serif !important;
+          font-family: 'JetBrains Mono', 'IRANSansX', 'Vazirmatn', system-ui, -apple-system, BlinkMacSystemFont, sans-serif !important;
         }
 
         /* Align flipped text to the correct edge. */
